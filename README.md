@@ -41,10 +41,10 @@ Aqui no GitHub eu publico o código por trás do que ensino: ferramentas open so
 
 <!-- BLOG:START -->
 
+- [DEBUG no Django: a configuração que liga sozinha](https://ryanmorais.com.br/blog/debug-no-django-a-configuracao-que-liga-sozinha/)
 - [WebVigil: o scanner que eu criei para achar falhas em sites](https://ryanmorais.com.br/blog/webvigil-o-scanner-que-eu-criei-para-achar-falhas-em-sites/)
 - [Configuração do MCP: quem escreve nela decide o que roda](https://ryanmorais.com.br/blog/configuracao-do-mcp-quem-escreve-nela-decide-o-que-roda/)
 - [O que a política de privacidade do seu site precisa dizer](https://ryanmorais.com.br/blog/o-que-a-politica-de-privacidade-do-seu-site-precisa-dizer/)
-- [Roubo de cookie de sessão: o que o 2FA não protege](https://ryanmorais.com.br/blog/roubo-de-cookie-de-sessao-o-que-o-2fa-nao-protege/)
 <!-- BLOG:END -->
 
 [Ver todos os artigos →](https://ryanmorais.com.br/blog/)
