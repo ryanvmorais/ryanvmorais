@@ -41,10 +41,10 @@ Here on GitHub I publish the code behind what I teach: open source tools, hands-
 
 <!-- BLOG:START -->
 
+- [UTF-8 no Python 3.15: onde o acento ainda quebra](https://ryanmorais.com.br/blog/utf-8-no-python-3-15-onde-o-acento-ainda-quebra/)
 - [Como estudar uma tecnologia nova pela documentação oficial](https://ryanmorais.com.br/blog/como-estudar-uma-tecnologia-nova-pela-documentacao-oficial/)
 - [Cookies de terceiros no Chrome: o que muda no seu banner](https://ryanmorais.com.br/blog/cookies-de-terceiros-no-chrome-o-que-muda-no-seu-banner/)
 - [DEBUG no Django: a configuração que liga sozinha](https://ryanmorais.com.br/blog/debug-no-django-a-configuracao-que-liga-sozinha/)
-- [WebVigil: o scanner que eu criei para achar falhas em sites](https://ryanmorais.com.br/blog/webvigil-o-scanner-que-eu-criei-para-achar-falhas-em-sites/)
 <!-- BLOG:END -->
 
 [See all articles (in Portuguese) →](https://ryanmorais.com.br/blog/)
