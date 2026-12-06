@@ -66,7 +66,7 @@ jobs:
       - name: Puxar vídeos do feed do canal
         # Fixada por SHA, nunca @master: é Action de terceiro. O Dependabot lê o
         # comentário de versão e propõe o SHA novo (dependabot.yml).
-        uses: gautamkrishnar/blog-post-workflow@f177491c77670f150ab4e9b9890254d8eba4164b # 1.9.7
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
         with:
           feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCIwlroMxTGcwdM2zPu2a6NQ"
           comment_tag_name: "YOUTUBE"
