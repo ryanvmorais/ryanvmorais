@@ -21,7 +21,7 @@ updates:
       default-days: 7
     open-pull-requests-limit: 5
     commit-message:
-      prefix: "ci"
+      prefix: "chore(ci)"
     labels:
       - "dependencies"
     groups:
