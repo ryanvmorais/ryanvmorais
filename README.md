@@ -41,10 +41,10 @@ Aqui no GitHub eu publico o código por trás do que ensino: ferramentas open so
 
 <!-- BLOG:START -->
 
+- [O que acontece com o que você manda para a API de IA](https://ryanmorais.com.br/blog/o-que-acontece-com-o-que-voce-manda-para-a-api-de-ia/)
+- [Backup imutável: o que nem o token do backup apaga](https://ryanmorais.com.br/blog/backup-imutavel-o-que-nem-o-token-do-backup-apaga/)
 - [MailVigil: o programa que criei para chegar ao p=reject](https://ryanmorais.com.br/blog/mailvigil-o-programa-que-criei-para-chegar-ao-p-reject/)
 - [UTF-8 no Python 3.15: onde o acento ainda quebra](https://ryanmorais.com.br/blog/utf-8-no-python-3-15-onde-o-acento-ainda-quebra/)
-- [Como estudar uma tecnologia nova pela documentação oficial](https://ryanmorais.com.br/blog/como-estudar-uma-tecnologia-nova-pela-documentacao-oficial/)
-- [Cookies de terceiros no Chrome: o que muda no seu banner](https://ryanmorais.com.br/blog/cookies-de-terceiros-no-chrome-o-que-muda-no-seu-banner/)
 <!-- BLOG:END -->
 
 [Ver todos os artigos →](https://ryanmorais.com.br/blog/)
