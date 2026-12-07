@@ -41,10 +41,10 @@ Aqui no GitHub eu publico o código por trás do que ensino: ferramentas open so
 
 <!-- BLOG:START -->
 
+- [O que significa o Brasil ter 10 milhões de devs no GitHub](https://ryanmorais.com.br/blog/o-que-significa-o-brasil-ter-10-milhoes-de-devs-no-github/)
 - [O que acontece com o que você manda para a API de IA](https://ryanmorais.com.br/blog/o-que-acontece-com-o-que-voce-manda-para-a-api-de-ia/)
 - [Backup imutável: o que nem o token do backup apaga](https://ryanmorais.com.br/blog/backup-imutavel-o-que-nem-o-token-do-backup-apaga/)
 - [MailVigil: o programa que criei para chegar ao p=reject](https://ryanmorais.com.br/blog/mailvigil-o-programa-que-criei-para-chegar-ao-p-reject/)
-- [UTF-8 no Python 3.15: onde o acento ainda quebra](https://ryanmorais.com.br/blog/utf-8-no-python-3-15-onde-o-acento-ainda-quebra/)
 <!-- BLOG:END -->
 
 [Ver todos os artigos →](https://ryanmorais.com.br/blog/)
