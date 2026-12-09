@@ -41,10 +41,10 @@ Aqui no GitHub eu publico o código por trás do que ensino: ferramentas open so
 
 <!-- BLOG:START -->
 
+- [Spec antes do código: o que a IA decide por você](https://ryanmorais.com.br/blog/spec-antes-do-codigo-o-que-a-ia-decide-por-voce/)
+- [Descadastro de um clique: o que o Gmail pede e como fazer](https://ryanmorais.com.br/blog/descadastro-de-um-clique-o-que-o-gmail-pede-e-como-fazer/)
 - [O que significa o Brasil ter 10 milhões de devs no GitHub](https://ryanmorais.com.br/blog/o-que-significa-o-brasil-ter-10-milhoes-de-devs-no-github/)
 - [O que acontece com o que você manda para a API de IA](https://ryanmorais.com.br/blog/o-que-acontece-com-o-que-voce-manda-para-a-api-de-ia/)
-- [Backup imutável: o que nem o token do backup apaga](https://ryanmorais.com.br/blog/backup-imutavel-o-que-nem-o-token-do-backup-apaga/)
-- [MailVigil: o programa que criei para chegar ao p=reject](https://ryanmorais.com.br/blog/mailvigil-o-programa-que-criei-para-chegar-ao-p-reject/)
 <!-- BLOG:END -->
 
 [Ver todos os artigos →](https://ryanmorais.com.br/blog/)
