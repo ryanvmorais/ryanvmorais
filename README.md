@@ -41,10 +41,10 @@ Aqui no GitHub eu publico o código por trás do que ensino: ferramentas open so
 
 <!-- BLOG:START -->
 
+- [t-strings no Python: o site inteiro sem escrever um .html](https://ryanmorais.com.br/blog/t-strings-no-python-o-site-inteiro-sem-escrever-um-html/)
 - [Spec antes do código: o que a IA decide por você](https://ryanmorais.com.br/blog/spec-antes-do-codigo-o-que-a-ia-decide-por-voce/)
 - [Descadastro de um clique: o que o Gmail pede e como fazer](https://ryanmorais.com.br/blog/descadastro-de-um-clique-o-que-o-gmail-pede-e-como-fazer/)
 - [O que significa o Brasil ter 10 milhões de devs no GitHub](https://ryanmorais.com.br/blog/o-que-significa-o-brasil-ter-10-milhoes-de-devs-no-github/)
-- [O que acontece com o que você manda para a API de IA](https://ryanmorais.com.br/blog/o-que-acontece-com-o-que-voce-manda-para-a-api-de-ia/)
 <!-- BLOG:END -->
 
 [Ver todos os artigos →](https://ryanmorais.com.br/blog/)
