@@ -41,10 +41,10 @@ Here on GitHub I publish the code behind what I teach: open source tools, hands-
 
 <!-- BLOG:START -->
 
+- [Seu README explica o projeto em 30 segundos?](https://ryanmorais.com.br/blog/seu-readme-explica-o-projeto-em-30-segundos/)
 - [Seu certificado HTTPS vai durar 64 dias: o que pode quebrar](https://ryanmorais.com.br/blog/seu-certificado-https-vai-durar-64-dias-o-que-pode-quebrar/)
 - [A ANPD virou agência: o que muda para quem trata dados](https://ryanmorais.com.br/blog/a-anpd-virou-agencia-o-que-muda-para-quem-trata-dados/)
 - [DMARC Fácil: o verificador de SPF, DKIM e DMARC que eu criei](https://ryanmorais.com.br/blog/dmarc-facil-o-verificador-de-spf-dkim-e-dmarc-que-eu-criei/)
-- [t-strings no Python: o site inteiro sem escrever um .html](https://ryanmorais.com.br/blog/t-strings-no-python-o-site-inteiro-sem-escrever-um-html/)
 <!-- BLOG:END -->
 
 [See all articles (in Portuguese) →](https://ryanmorais.com.br/blog/)
