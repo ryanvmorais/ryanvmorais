@@ -41,10 +41,10 @@ Here on GitHub I publish the code behind what I teach: open source tools, hands-
 
 <!-- BLOG:START -->
 
+- [Currículo em duas colunas atrapalha no ATS? Fiz o teste](https://ryanmorais.com.br/blog/curriculo-em-duas-colunas-atrapalha-no-ats-fiz-o-teste/)
+- [Seu teste já falhou alguma vez? Sabotagem e teste de mutação](https://ryanmorais.com.br/blog/seu-teste-ja-falhou-alguma-vez-sabotagem-e-teste-de-mutacao/)
 - [FalhaViva: o painel de falhas exploradas que eu criei](https://ryanmorais.com.br/blog/falhaviva-o-painel-de-falhas-exploradas-que-eu-criei/)
 - [O GitHub bloqueou o pull_request_target: como migrar](https://ryanmorais.com.br/blog/o-github-bloqueou-o-pull-request-target-como-migrar/)
-- [A Cloudflare vai enviar dados do seu site para IA: e a LGPD?](https://ryanmorais.com.br/blog/a-cloudflare-vai-enviar-dados-do-seu-site-para-ia-e-a-lgpd/)
-- [Seu README explica o projeto em 30 segundos?](https://ryanmorais.com.br/blog/seu-readme-explica-o-projeto-em-30-segundos/)
 <!-- BLOG:END -->
 
 [See all articles (in Portuguese) →](https://ryanmorais.com.br/blog/)
