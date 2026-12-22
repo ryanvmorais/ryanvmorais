@@ -41,10 +41,10 @@ Aqui no GitHub eu publico o código por trás do que ensino: ferramentas open so
 
 <!-- BLOG:START -->
 
+- [Repositório público: a segurança que o GitHub dá de graça](https://ryanmorais.com.br/blog/repositorio-publico-a-seguranca-que-o-github-da-de-graca/)
 - [Currículo em duas colunas atrapalha no ATS? Fiz o teste](https://ryanmorais.com.br/blog/curriculo-em-duas-colunas-atrapalha-no-ats-fiz-o-teste/)
 - [Seu teste já falhou alguma vez? Sabotagem e teste de mutação](https://ryanmorais.com.br/blog/seu-teste-ja-falhou-alguma-vez-sabotagem-e-teste-de-mutacao/)
 - [FalhaViva: o painel de falhas exploradas que eu criei](https://ryanmorais.com.br/blog/falhaviva-o-painel-de-falhas-exploradas-que-eu-criei/)
-- [O GitHub bloqueou o pull_request_target: como migrar](https://ryanmorais.com.br/blog/o-github-bloqueou-o-pull-request-target-como-migrar/)
 <!-- BLOG:END -->
 
 [Ver todos os artigos →](https://ryanmorais.com.br/blog/)
