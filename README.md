@@ -41,10 +41,10 @@ Aqui no GitHub eu publico o código por trás do que ensino: ferramentas open so
 
 <!-- BLOG:START -->
 
+- [Database is locked: até onde o SQLite aguenta em produção](https://ryanmorais.com.br/blog/database-is-locked-ate-onde-o-sqlite-aguenta-em-producao/)
 - [Tokenômetro: quantos tokens a mais o português gasta na IA](https://ryanmorais.com.br/blog/tokenometro-quantos-tokens-a-mais-o-portugues-gasta-na-ia/)
 - [Acessibilidade de site é lei no Brasil: o que a LBI exige](https://ryanmorais.com.br/blog/acessibilidade-de-site-e-lei-no-brasil-o-que-a-lbi-exige/)
 - [Repositório público: a segurança que o GitHub dá de graça](https://ryanmorais.com.br/blog/repositorio-publico-a-seguranca-que-o-github-da-de-graca/)
-- [Currículo em duas colunas atrapalha no ATS? Fiz o teste](https://ryanmorais.com.br/blog/curriculo-em-duas-colunas-atrapalha-no-ats-fiz-o-teste/)
 <!-- BLOG:END -->
 
 [Ver todos os artigos →](https://ryanmorais.com.br/blog/)
